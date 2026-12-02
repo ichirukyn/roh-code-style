@@ -1,0 +1,36 @@
+{
+  "name": "@roh/code-style",
+  "version": "0.0.0",
+  "files": [
+    "*.js",
+    "plugin",
+    "shared"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./react": "./react.js",
+    "./next": "./next.js",
+    "./typescript": "./typescript.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "eslint-plugin-check-file": "^3.3.2",
+    "eslint-plugin-perfectionist": "^5.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "globals": "^17.14.0",
+    "typescript-eslint": "^8.74.0"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-config-next": ">=15.0.0",
+    "next": ">=15.0.0"
+  },
+  "peerDependenciesMeta": {
+    "eslint-config-next": {
+      "optional": true
+    }
+  }
+}
