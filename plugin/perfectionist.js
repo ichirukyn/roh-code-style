@@ -77,7 +77,7 @@ export default [
             { groupName: 'reserved', elementNamePattern: '^(key|ref)$' },
             { groupName: 'callbacks', elementNamePattern: '^on[A-Z].*' },
           ],
-          groups: ['reserved', 'unknown', 'shorthand-prop', 'multiline-prop', 'callbacks'],
+          groups: ['reserved', 'unknown', 'multiline-prop', 'callbacks', 'shorthand-prop'],
         },
       ],
     },
