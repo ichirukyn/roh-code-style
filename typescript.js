@@ -1,10 +1,12 @@
 import globals from 'globals'
 import tsEslint from 'typescript-eslint'
+import { filesTs } from './shared/const.js'
 
 /** @type {import('eslint').Linter.Config[]} */
 export default [
   ...tsEslint.config({
     name: 'roh-typescript',
+    files: [filesTs],
     extends: [tsEslint.configs.recommended],
     languageOptions: {
       ecmaVersion: 2025,
