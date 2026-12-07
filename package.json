@@ -10,6 +10,7 @@
     ".": "./index.js",
     "./react": "./react.js",
     "./next": "./next.js",
+    "./nest": "./nest.js",
     "./typescript": "./typescript.js"
   },
   "type": "module",
