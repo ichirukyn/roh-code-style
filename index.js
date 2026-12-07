@@ -12,6 +12,7 @@ import { default_, files, ignores } from './shared/const.js'
 
 export default {
   typescript: [...default_, ...typescript, ...fsd, ...sonar, ...checkFile, ...stylistic],
+  typescript_flat: [...default_, ...typescript],
   plugins: {
     all: [...fsd, ...sonar, ...checkFile, ...stylistic, ...perfectionist],
     fsd,
